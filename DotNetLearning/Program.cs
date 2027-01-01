@@ -89,5 +89,18 @@ public class Program
         Console.WriteLine("Product Name : " + result);
 
 
+        MathTeacher teacher = new MathTeacher();
+        teacher.personId = 123;
+        teacher.personName = "Sandip";
+        teacher.subject = "Maths";
+
+        
+        teacher.printTeacherData();
+        teacher.PersonDetails();
+
+        teacher.addNumbers(12, 12);
+        teacher.addNumbers(12, 12, 12);
+
+
     }
 }

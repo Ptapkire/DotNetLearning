@@ -13,6 +13,7 @@ namespace DotNetLearning
 
         public void setProductDetails(int id, string name)
         {
+            // we are storing the object data into class variable.
             productId = id;
             productName = name;
         }
