@@ -102,5 +102,16 @@ public class Program
         teacher.addNumbers(12, 12, 12);
 
 
+        MobileCateggory catObj = new MobileCateggory();
+
+        catObj.setCategory(12);
+        catObj.categoryName = "Mobile";
+        catObj.printDetails();
+
+        PaytmPaymentMode payObj = new PaytmPaymentMode();
+        payObj.paymentId = 44;
+        payObj.printDetails();
+
+
     }
 }

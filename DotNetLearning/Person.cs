@@ -38,7 +38,7 @@ namespace DotNetLearning
             Console.WriteLine("Person id is : "+ personId + " and person name is : "+ personName + " and subject is : "+ subject);
         }
 
-        public override void PersonDetails() // Runtime Polymorphism - same method but different classes
+        public override void PersonDetails() // Runtime Polymorphism - same method but different classes and different behaviour.
         {
             Console.WriteLine("Id is :" + personId + "and person name is :" + personName);
         }
