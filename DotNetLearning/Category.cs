@@ -4,7 +4,8 @@ using System.Text;
 
 namespace DotNetLearning
 {
-    public abstract class Category // Abstract class - cannot create object of abstract class but can create reference variable of abstract class.
+    // Abstract class - cannot create object of abstract class but can create reference variable of abstract class.
+    public abstract class Category 
     {
         public int categoryId { get; set; }
         public string categoryName { get; set; } = string.Empty;

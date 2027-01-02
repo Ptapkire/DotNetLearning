@@ -32,6 +32,8 @@ public class Program
 
         Console.WriteLine("RollNo: " + rollNo);
         Console.WriteLine("Mobile No: " + mobileNo);
+        Console.WriteLine("-----------------------------------------------------------------------------");
+
 
         // Multiple list of data store
         List<string> cityList1 = new List<string>();
@@ -41,6 +43,8 @@ public class Program
         cityList1.Add("Baramati");
 
         Console.WriteLine("Second Element: " + cityList1[1]); // 2 element -- Mumbai
+        Console.WriteLine("-----------------------------------------------------------------------------");
+
 
 
         Student studObj = new Student();
@@ -67,6 +71,8 @@ public class Program
         {
             studentName = "Ramesh"
         };
+        Console.WriteLine("-----------------------------------------------------------------------------");
+
 
         Employee empObj = new Employee();
 
@@ -80,6 +86,8 @@ public class Program
         Console.WriteLine("Addition of Two Numbers: " + res);
 
         Console.WriteLine("Employee Id: " + empObj.empId());
+        Console.WriteLine("-----------------------------------------------------------------------------");
+
 
 
         Product prodObj = new Product();
@@ -87,6 +95,8 @@ public class Program
 
         var result = prodObj.getProductName();
         Console.WriteLine("Product Name : " + result);
+        Console.WriteLine("-----------------------------------------------------------------------------");
+
 
 
         MathTeacher teacher = new MathTeacher();
@@ -100,6 +110,8 @@ public class Program
 
         teacher.addNumbers(12, 12);
         teacher.addNumbers(12, 12, 12);
+        Console.WriteLine("-----------------------------------------------------------------------------");
+
 
 
         MobileCateggory catObj = new MobileCateggory();
@@ -107,11 +119,21 @@ public class Program
         catObj.setCategory(12);
         catObj.categoryName = "Mobile";
         catObj.printDetails();
+        Console.WriteLine("-----------------------------------------------------------------------------");
+
 
         PaytmPaymentMode payObj = new PaytmPaymentMode();
         payObj.paymentId = 44;
         payObj.printDetails();
+        Console.WriteLine("-----------------------------------------------------------------------------");
 
 
+        ListExample list = new ListExample();
+        var isEven = list.checkEven(12);
+        Console.WriteLine("Is Even: " + isEven);
+
+        list.printCityList();
+        list.printCategoryList();
+        Console.WriteLine("-----------------------------------------------------------------------------");
     }
 }
